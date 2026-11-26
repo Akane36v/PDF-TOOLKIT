@@ -1,0 +1,26 @@
+# API, configuration, and multipart uploads
+fastapi>=0.121.3,<1
+pydantic>=2.14,<3
+pydantic-settings>=2.11,<3
+python-multipart>=0.0.22,<1
+uvicorn>=0.38,<1
+
+# Local document processing and format validation
+pikepdf>=10.18,<11
+PyMuPDF>=1.26,<2
+pymupdf4llm>=0.2,<1
+pdf2docx>=0.5.13,<0.6
+python-pptx>=1.0.2,<2
+pdfplumber>=0.11.10,<1
+openpyxl>=3.1.5,<4
+img2pdf>=0.6.3,<1
+Pillow>=13,<14
+ocrmypdf>=17.14.2,<18
+olefile>=0.47,<1
+lxml>=5,<8
+
+# Testing and code quality
+pytest>=8.4,<10
+httpx>=0.28.1,<1
+ruff>=0.14,<1
+black>=25.9,<27
